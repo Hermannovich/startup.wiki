@@ -1,4 +1,4 @@
-# STARTUP
+# Introduction
 
 It aims to provide my small experience in the development of software in a start-up.
 I will not provide any solution that we have used to implement the software of these start-up. But try to provide my vision of what it is needed in terms of technical architecture to build a great software and maintain it.
